@@ -1,0 +1,9 @@
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+.vscode/
+*.code-workspace
+.history/
